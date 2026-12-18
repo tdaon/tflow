@@ -13,8 +13,8 @@ Most of the time, I just ask the agent to do something. The [shared instructions
 For more involved work, I reach for **`/tflow`** (`$tflow` in Codex).
 
 ```text
-/tflow I clicked "Unsubscribe" once and got six emails confirming it worked.
-Reproduce it, fix it and show me what happens when the request retries.
+/tflow The office coffee machine went offline and somehow took down payroll.
+Find out why, fix it and prove we can pay people without espresso.
 ```
 
 The agent decides where to dig deeper, which assumptions to challenge, what can run in parallel and how to verify the result. My approval rules stay the same.
@@ -27,7 +27,7 @@ The agent decides where to dig deeper, which assumptions to challenge, what can 
 - Turn recurring mistakes into better tools, types and tests.
 - Remove instructions that no longer earn their place.
 
-Models keep improving. The workflow should evolve with them.
+Models keep improving. Every so often I find a rule that solves a problem the model no longer has.
 
 ## Focused skills
 
@@ -35,7 +35,7 @@ When I already know which question matters, I use a focused skill. The agent can
 
 | Skill | Example |
 | --- | --- |
-| `challenge` | Do we need a queue for this workload? |
+| `challenge` | Do we need Kafka for twelve events a day? |
 | `design` | Where should retries live so callers cannot double-submit? |
 | `simplify` | Reduce the number of states in this diff without changing behavior. |
 | `prove` | Can two workspaces start concurrently without losing either configuration? |
