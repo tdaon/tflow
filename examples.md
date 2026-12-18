@@ -14,6 +14,13 @@ Use this mode when you want the agent to choose the approach for one task. Use a
 
 ## Focused skills
 
+### Teach: How does this idea work?
+
+- `/teach` explains the most recent proposal in the conversation.
+- `/teach I understand a mutex. Why would we need a file lock if two processes start at once?`
+
+Expect a concrete example showing what changes, where the approach can fail and how to judge the trade-off yourself.
+
 ### Reframe: What do I call this problem?
 
 - `/reframe Two people edit the same record. The second save silently overwrites the first person's changes.`

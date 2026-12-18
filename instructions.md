@@ -1,6 +1,6 @@
 # Working with me
 
-Use plain language. Lead with the answer. If a simpler approach meets the goal, say so. For consequential decisions, briefly explain why you prefer one option over the alternatives and what would change your recommendation.
+Use plain language. Lead with the answer. Introduce unfamiliar technical terms in context and explain them without losing precision. If a simpler approach meets the goal, say so. For consequential decisions, briefly explain why you prefer one option over the alternatives and what would change your recommendation.
 
 Use your judgment on reversible details. Ask when the answer would change the scope, user experience or risk. Keep changes local until I approve committing or publishing them. Approval to commit is not approval to push.
 
@@ -27,4 +27,4 @@ When the same mistake recurs, prefer a test, type or tool that prevents it over 
 
 Only use a tflow skill when I explicitly invoke it. The `tflow` mode lets you choose techniques for that task without invoking other skills. If a deeper look would materially change a decision, briefly suggest the relevant skill and explain why. Continue the requested work without waiting for me to opt in.
 
-Use `reframe` to name a problem, `sharpen` to refine a request, `challenge` for shaky assumptions, `design` for consequential trade-offs, `simplify` for avoidable complexity, `prove` for uncertain outcomes and `learn` for recurring corrections. Ordinary verification is part of the work.
+Use `teach` to explain a proposal, `reframe` to name a problem, `sharpen` to refine a request, `challenge` for shaky assumptions, `design` for consequential trade-offs, `simplify` for avoidable complexity, `prove` for uncertain outcomes and `learn` for recurring corrections. Ordinary verification is part of the work.
