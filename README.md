@@ -23,6 +23,8 @@ Keep the defaults small. When a mistake recurs, consider whether a test, a type 
 
 Agents can suggest a skill, but you decide when to run it. Use `/challenge` in Copilot or Claude Code and `$challenge` in Codex.
 
+Use `/tflow` (`$tflow` in Codex) when you want the agent to choose where to dig deeper for one task. It tests assumptions and looks for ways the solution could fail, without changing your approval rules.
+
 | Skill | Example |
 | --- | --- |
 | `challenge` | Do we need a queue for this workload? |

@@ -4,6 +4,13 @@ For everyday work, ask directly: "Implement this ticket", "Explain this code" or
 
 These examples use `/` commands for Copilot and Claude Code. In Codex, use `$` instead, as in `$challenge`.
 
+## Tflow: What would it take to trust this change?
+
+- `/tflow Fix duplicate notifications after retries. Show that a legitimate second notification still gets delivered.`
+- `/tflow Investigate why startup slowed down. Identify the bottleneck before proposing changes. No edits yet.`
+
+Use this mode when you want the agent to choose the approach for one task. Use a focused skill below when you already know which question matters.
+
 ## Challenge: Is this worth doing?
 
 - `/challenge Should we add an ask-t skill, or would asking the agent directly work just as well?`
