@@ -35,6 +35,8 @@ When I already know which question matters, I use a focused skill. The agent can
 
 | Skill | Example |
 | --- | --- |
+| `reframe` | Two people save the same form. The last one wins. What do we call that? |
+| `sharpen` | Turn "make startup faster" into a request we can measure. |
 | `challenge` | Do we need Kafka for twelve events a day? |
 | `design` | Where should retries live so callers cannot double-submit? |
 | `simplify` | Reduce the number of states in this diff without changing behavior. |

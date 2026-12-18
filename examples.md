@@ -14,6 +14,20 @@ Use this mode when you want the agent to choose the approach for one task. Use a
 
 ## Focused skills
 
+### Reframe: What do I call this problem?
+
+- `/reframe Two people edit the same record. The second save silently overwrites the first person's changes.`
+- `/reframe Our tests pass locally but fail in CI. What terms would help me distinguish the possible causes?`
+
+Expect plain-language explanations tied to your example and a clearer description of the problem.
+
+### Sharpen: How can I ask for a better result?
+
+- `/sharpen Make startup faster without changing what users see.`
+- `/sharpen Help me ask for a fix to the flaky CI test without assuming it's a timing issue.`
+
+Expect a prompt you can reuse, with a way to check success and a brief explanation of what changed. The agent does not execute the prompt.
+
 ### Challenge: Is this worth doing?
 
 - `/challenge Should we add an ask-t skill, or would asking the agent directly work just as well?`
