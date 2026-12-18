@@ -2,6 +2,16 @@
 
 tflow is a starting point for working with coding agents across Copilot, Claude Code and Codex.
 
+## Main mode: `/tflow`
+
+Give the agent a goal and a way to tell whether it succeeded. Use `/tflow` in Copilot or Claude Code and `$tflow` in Codex.
+
+```text
+/tflow Fix duplicate notifications after retries. Show that a legitimate second notification still gets delivered.
+```
+
+For that task, the agent chooses where to dig deeper, delegates independent work when useful and verifies the combined result. You opt in each time. Your approval rules stay the same.
+
 ## Philosophy
 
 Be clear about the outcome, the boundaries and what counts as evidence. Let the agent choose how to get there.
@@ -19,11 +29,9 @@ Keep the defaults small. When a mistake recurs, consider whether a test, a type 
 
 [instructions.md](instructions.md) contains the first two layers. Review these defaults before installing.
 
-## Optional skills
+## Focused skills
 
-Agents can suggest a skill, but you decide when to run it. Use `/challenge` in Copilot or Claude Code and `$challenge` in Codex.
-
-Use `/tflow` (`$tflow` in Codex) when you want the agent to choose where to dig deeper for one task. It tests assumptions and looks for ways the solution could fail, without changing your approval rules.
+When you already know which question matters, use a focused skill directly. Agents can suggest one, but you decide when to run it.
 
 | Skill | Example |
 | --- | --- |
