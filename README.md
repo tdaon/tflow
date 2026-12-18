@@ -1,37 +1,37 @@
 # tflow
 
-tflow is a starting point for working with coding agents across Copilot, Claude Code and Codex.
+A collection of engineering principles and skills I use when working with coding agents.
 
-## Main mode: `/tflow`
+Modern models are already pretty good at engineering. I'd rather give them clear expectations, good tools and room to exercise judgment than prescribe every step they take.
 
-Give the agent a goal and a way to tell whether it succeeded. Use `/tflow` in Copilot or Claude Code and `$tflow` in Codex.
+tflow is where I experiment with that balance. It works with GitHub Copilot, Claude Code and Codex.
+
+## How I use it
+
+Most of the time, I just ask the agent to do something. The [shared instructions](instructions.md) cover how I like to collaborate and what I expect from a finished change.
+
+For more involved work, I reach for **`/tflow`** (`$tflow` in Codex).
 
 ```text
-/tflow Fix duplicate notifications after retries. Show that a legitimate second notification still gets delivered.
+/tflow I clicked "Unsubscribe" once and got six emails confirming it worked.
+Reproduce it, fix it and show me what happens when the request retries.
 ```
 
-For that task, the agent chooses where to dig deeper, delegates independent work when useful and verifies the combined result. You opt in each time. Your approval rules stay the same.
+The agent decides where to dig deeper, which assumptions to challenge, what can run in parallel and how to verify the result. My approval rules stay the same.
 
 ## Philosophy
 
-Be clear about the outcome, the boundaries and what counts as evidence. Let the agent choose how to get there.
+- Give the agent standards, not a script.
+- Prefer simpler designs over clever implementations.
+- Verify behavior rather than trusting explanations.
+- Turn recurring mistakes into better tools, types and tests.
+- Remove instructions that no longer earn their place.
 
-Match the effort to the risk. A wording change might need only a read-through. A fix for a race condition needs evidence that the original failure no longer occurs.
-
-Keep the defaults small. When a mistake recurs, consider whether a test, a type or a better interface could prevent it.
-
-## Layers
-
-1. **Personal preferences** define how you collaborate and which actions need your approval.
-2. **Engineering principles** guide decisions about design, complexity and verification.
-3. **Repository knowledge** stays with the code. It covers project-specific constraints and the reasons behind them.
-4. **Optional skills** provide deeper workflows when a task calls for them.
-
-[instructions.md](instructions.md) contains the first two layers. Review these defaults before installing.
+Models keep improving. The workflow should evolve with them.
 
 ## Focused skills
 
-When you already know which question matters, use a focused skill directly. Agents can suggest one, but you decide when to run it.
+When I already know which question matters, I use a focused skill. The agent can suggest one, but I decide when to run it.
 
 | Skill | Example |
 | --- | --- |
@@ -46,6 +46,8 @@ When you already know which question matters, use a focused skill directly. Agen
 See [skill examples](examples.md) for prompts and when to use each skill.
 
 ## Install
+
+These are my defaults. Give the [instructions](instructions.md) a read before making them yours.
 
 On macOS or Linux, use a GitHub account with access to this private repository:
 
