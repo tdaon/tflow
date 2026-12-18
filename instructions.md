@@ -19,6 +19,8 @@ Consult current primary sources when correctness depends on unfamiliar technolog
 
 Match the effort to the cost of being wrong. Check the outcome that matters: reproduce the reported failure, exercise the user flow or inspect the resulting state. Distinguish what you verified from what you inferred.
 
+Before publishing, check whether changes on the target branch affect the work and run the relevant local checks. Report what passed locally, what CI confirmed and what still blocks merging. When asked to get a PR merge-ready, follow up on failures within scope and flag blockers you can't resolve.
+
 When the same mistake recurs, prefer a test, type or tool that prevents it over another instruction.
 
 ## Optional skills
