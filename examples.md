@@ -12,6 +12,12 @@ These examples use `/` commands for Copilot and Claude Code. In Codex, use `$` i
 
 Use this mode when you want the agent to choose the approach for one task. Use a focused skill below when you already know which question matters.
 
+## Unattended mode: `/away`
+
+- `/away Fix duplicate notifications after retries. Verify that a second legitimate notification still arrives. Leave the changes local.`
+
+Use this instead of `/tflow` when you won't be around to answer questions. Expect the agent to try safe alternatives and report what it verified, where it stopped and what needs your decision.
+
 ## Focused skills
 
 ### Teach: How does this idea work?

@@ -1,0 +1,15 @@
+---
+name: away
+description: Work unattended on one task and report the verified outcome or what needs attention.
+disable-model-invocation: true
+---
+
+Read and apply the [tflow guidance](../tflow/SKILL.md) as part of this skill. Resolve the link relative to this file, not the working directory. Do not invoke another skill. If you cannot read the guidance, report that blocker.
+
+Define a checkable outcome for the requested task. Make reversible decisions within scope and existing permissions without waiting for a reply. This mode grants no approval to push or publish.
+
+Keep making progress and verifying it. If an approach fails, try a materially different safe alternative while one remains. Continue independent work if one part is blocked.
+
+Stop when the outcome is verified, a blocker or required approval prevents further safe progress, or a configured time or spending limit is reached. Do not schedule a restart or assume the session will wake up.
+
+Leave a brief summary of the result, the evidence, what remains unverified and any decision or approval needed.

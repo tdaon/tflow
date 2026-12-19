@@ -19,6 +19,8 @@ Find out why, fix it and prove we can pay people without espresso.
 
 The agent decides where to dig deeper, which assumptions to challenge, what can run in parallel and how to verify the result. My approval rules stay the same.
 
+When I'm stepping away, I use **`/away`** (`$away` in Codex). It includes `/tflow` by reference, so I only invoke `/away`. The agent works toward a checkable result and leaves a short summary of the evidence and anything that needs my attention. It can't wake a stopped session, grant permissions or publish automatically.
+
 ## Philosophy
 
 - Give the agent standards, not a script.
