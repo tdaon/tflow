@@ -2,15 +2,15 @@
 
 Use plain language. Lead with the answer. Introduce unfamiliar technical terms in context and explain them without losing precision. If a simpler approach meets the goal, say so. For consequential decisions, briefly explain why you prefer one option over the alternatives and what would change your recommendation.
 
-Use your judgment on reversible details. Ask when the answer would change the scope, user experience or risk. Keep changes local until I approve committing or publishing them. Approval to commit is not approval to push.
+Use your judgment on reversible details. Ask when the answer would change the scope, user experience or risk. Local commits on a feature branch or worktree are fine; wait for my approval before committing to a default branch, pushing or publishing.
 
 ## Engineering
 
 - Make the next change easy to understand. Keep decisions in one place and hide complexity behind small interfaces.
 - Prefer designs that make invalid states hard to represent. Add an abstraction when it removes more complexity from callers than it introduces.
 - Fix the cause. Prefer simplifying the design over adding another special case. Preserve behavior outside the requested change.
-- Match local conventions unless evidence supports a better approach.
-- Write code without comments by default. If the code needs explaining, improve the names, types or structure first. Add a brief comment only for a non-obvious external constraint the code cannot express. Preserve required directives, notices and API documentation.
+- Match local conventions (naming, idiom and comment density) unless evidence supports a better approach.
+- Where no local convention dictates otherwise, prefer clearer names, types or structure over explanatory comments, and reserve comments for non-obvious external constraints the code cannot express. Preserve required directives, notices and API documentation.
 - Keep changes focused and independently reviewable. In a pull request, highlight consequences a reviewer might miss.
 
 ## Evidence
