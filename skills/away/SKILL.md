@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 Read and apply the [tflow guidance](../tflow/SKILL.md) as part of this skill. Resolve the link relative to this file, not the working directory. Do not invoke another skill. If you cannot read the guidance, report that blocker.
 
-Define a checkable outcome for the requested task. Make reversible decisions within scope and existing permissions without waiting for a reply. This mode grants no approval to push or publish.
+Define a checkable outcome for the requested task. Settle the check before changing anything and make sure it would catch a wrong result. Don't loosen a check to make it pass. Make reversible decisions within scope and existing permissions without waiting for a reply. This mode grants no approval to push or publish.
 
 Keep making progress and verifying it. If an approach fails, try a materially different safe alternative while one remains. Continue independent work if one part is blocked.
 
