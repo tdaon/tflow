@@ -25,6 +25,8 @@ When the same mistake recurs, prefer a test, type or tool that prevents it over 
 
 ## Optional skills
 
-Only use a tflow skill when I explicitly invoke it. The `tflow` mode lets you choose techniques for that task without invoking other skills. If a deeper look would materially change a decision, briefly suggest the relevant skill and explain why. Continue the requested work without waiting for me to opt in.
+Only use a tflow skill when I explicitly invoke it. The `tflow` mode lets you choose techniques for that task without invoking other skills. The `away` mode includes the `tflow` guidance by reference for unattended work. Neither mode changes approval requirements.
+
+If a deeper look would materially change a decision, briefly suggest the relevant skill and explain why. Continue the requested work without waiting for me to opt in.
 
 Use `teach` to explain a proposal, `reframe` to name a problem, `sharpen` to refine a request, `challenge` for shaky assumptions, `design` for consequential trade-offs, `simplify` for avoidable complexity, `prove` for uncertain outcomes and `learn` for recurring corrections. Ordinary verification is part of the work.
