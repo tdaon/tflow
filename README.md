@@ -60,6 +60,16 @@ cd tflow
 ./install.sh
 ```
 
+On Windows, run the PowerShell installer from the checkout instead:
+
+```powershell
+git clone https://github.com/tdaon/tflow.git
+cd tflow
+powershell -ExecutionPolicy Bypass -File .\install.ps1
+```
+
+Windows only lets you link single files with Developer Mode on (Settings > System > For developers) or from an administrator shell, so turn one of those on first. Skill folders fall back to junctions and need neither.
+
 The installer links the instructions and skills for all three agents to this checkout. Keep it in place. If the installer reports a conflict, back up the existing file and move it aside before retrying.
 
 Start a fresh session. In Codex, a global `AGENTS.override.md` takes precedence.
@@ -71,5 +81,7 @@ From the same checkout, pull the latest changes and link any new skills:
 ```sh
 git pull --ff-only && ./install.sh
 ```
+
+On Windows, run `git pull --ff-only` followed by `powershell -ExecutionPolicy Bypass -File .\install.ps1`.
 
 Start a new session to pick up the changes.
