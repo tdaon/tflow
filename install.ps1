@@ -34,6 +34,13 @@ function Link([string]$source, [string]$target, [string]$phase) {
     try {
         New-Item -ItemType SymbolicLink -Path $target -Target $source | Out-Null
     } catch {
+        # Windows PowerShell 5.1 New-Item ignores Developer Mode; mklink honors it.
+        $kind = if ($isDirectory) { '/D ' } else { '' }
+        cmd /c "mklink $kind`"$target`" `"$source`" >nul 2>nul"
+        if ($LASTEXITCODE -eq 0) {
+            Write-Host "Linked $target"
+            return
+        }
         if ($isDirectory) {
             # Junctions need no admin rights or Developer Mode.
             New-Item -ItemType Junction -Path $target -Target $source | Out-Null
