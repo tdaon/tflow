@@ -69,6 +69,13 @@ By default, the agent can edit the current diff and check that behavior is prese
 
 Expect a verdict, repeatable evidence and a clear account of what remains unverified.
 
+### Create verification skill: How can agents check their work here?
+
+- `/create-verification-skill`
+- `/create-verification-skill Focus on the payments API. Retries must never charge a customer twice. Use the local test database only.`
+
+Run it once per repository. Expect a `verify` skill that agents can use on their own, evidence that it catches a deliberate fault and a list of what it can't check.
+
 ### Learn: What should change next time?
 
 - `/learn I keep correcting the same validation bug. Could a type or test prevent it?`

@@ -45,6 +45,7 @@ When I already know which question matters, I use a focused skill. The agent can
 | `simplify` | Reduce the number of states in this diff without changing behavior. |
 | `prove` | Can two workspaces start concurrently without losing either configuration? |
 | `learn` | Which correction from this session is worth keeping? |
+| `create-verification-skill` | How can an agent prove a change works in this repo? |
 
 **Don't treat this as a mandatory sequence.** Most tickets should still start with a simple natural-language request. Reach for a skill when you want the agent to focus its attention on a particular engineering concern.
 
