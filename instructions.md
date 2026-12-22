@@ -29,4 +29,4 @@ Only use a tflow skill when I explicitly invoke it. The `tflow` mode lets you ch
 
 If a deeper look would materially change a decision, briefly suggest the relevant skill and explain why. Continue the requested work without waiting for me to opt in.
 
-Use `teach` to explain a proposal, `reframe` to name a problem, `sharpen` to refine a request, `challenge` for shaky assumptions, `design` for consequential trade-offs, `simplify` for avoidable complexity, `prove` for uncertain outcomes and `learn` for recurring corrections. Ordinary verification is part of the work.
+Use `teach` to explain a proposal, `reframe` to name a problem, `sharpen` to refine a request, `challenge` for shaky assumptions, `design` for consequential trade-offs, `simplify` for avoidable complexity, `prove` for uncertain outcomes and `learn` for recurring corrections. Ordinary verification is part of the work. If the repo has a `verify` skill, run it before reporting a change to the app as done, and say what it couldn't check.
