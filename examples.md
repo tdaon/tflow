@@ -78,7 +78,15 @@ Run it once per repository. Expect a `verify` skill that agents can use on their
 
 ### Learn: What should change next time?
 
-- `/learn I keep correcting the same validation bug. Could a type or test prevent it?`
+- `/learn I had to explain our date format twice today. Where should that live?`
 - `/learn Did any of our instructions make this task harder? What could we remove?`
 
-Expect a proposed improvement and a way to evaluate it. The agent waits for approval before changing files or saving a preference.
+Expect short lists of what to change, what to save for later and what to drop. The agent waits for approval before changing files, creating issues or saving a preference.
+
+### Correct: How do we stop repeating this?
+
+- `/correct`
+- `/correct I keep fixing the same validation bug. Look through the last 30 pull requests.`
+- `/correct Review only. What keeps going wrong in this repo?`
+
+Expect up to three fixes, each with its evidence and a check shown to fail on a real past mistake. Only mistakes that happened at least twice count.

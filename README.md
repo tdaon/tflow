@@ -45,9 +45,12 @@ When I already know which question matters, I use a focused skill. The agent can
 | `simplify` | Reduce the number of states in this diff without changing behavior. |
 | `prove` | Can two workspaces start concurrently without losing either configuration? |
 | `learn` | Which correction from this session is worth keeping? |
+| `correct` | Which mistakes keep coming back, and what would make them impossible? |
 | `create-verification-skill` | How can an agent prove a change works in this repo? |
 
 **Don't treat this as a mandatory sequence.** Most tickets should still start with a simple natural-language request. Reach for a skill when you want the agent to focus its attention on a particular engineering concern.
+
+`learn` looks at one session. `correct` looks across a repo's history and fixes what keeps recurring. Both build on `reflect` and `correct` from Lauren Tan's [pstack](https://github.com/cursor/plugins/tree/main/pstack) (MIT).
 
 See [skill examples](examples.md) for prompts and when to use each skill.
 
