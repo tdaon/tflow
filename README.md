@@ -27,7 +27,7 @@ When I'm stepping away, I use **`/away`** (`$away` in Codex). It includes `/tflo
 2. **Each task:** just ask. Use `/tflow` when it's involved, or `/away` when you're stepping away.
 3. **If you had to correct the agent:** run `/learn` before closing the session.
 4. **Now and then:** run `/correct` to fix mistakes that keep coming back.
-5. **Before keeping a new instruction:** run `/eval` to see whether it changes anything.
+5. **Unsure a new instruction helps?** Run `/eval` before keeping it.
 
 Reach for the other skills only when you're stuck on that particular question.
 
