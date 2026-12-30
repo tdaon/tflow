@@ -4,6 +4,8 @@ description: Own a task through verification, challenging assumptions and testin
 disable-model-invocation: true
 ---
 
+Start by saying what problem you think we're solving, in different words from mine, so a misreading shows early. Then proceed.
+
 For this task, take responsibility for the outcome within the requested scope. Identify what would count as success and which assumption, if wrong, would change your approach.
 
 Choose the lightest approach that resolves the uncertainty. Do not run a checklist.
