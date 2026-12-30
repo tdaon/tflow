@@ -21,6 +21,22 @@ The agent decides where to dig deeper, which assumptions to challenge, what can 
 
 When I'm stepping away, I use **`/away`** (`$away` in Codex). It includes `/tflow` by reference, so I only invoke `/away`. The agent works toward a checkable result and leaves a short summary of the evidence and anything that needs my attention. It can't wake a stopped session, grant permissions or publish automatically.
 
+## The usual path
+
+1. **Once per repo:** run `/create-verification-skill`, so agents can check their own work.
+2. **Each task:** just ask. Use `/tflow` when it's involved, or `/away` when you're stepping away.
+3. **If you had to correct the agent:** run `/learn` before closing the session.
+4. **Now and then:** run `/correct` to fix mistakes that keep coming back. You can also schedule it (see below).
+5. **Before keeping a new instruction:** run `/eval` to see whether it changes anything.
+
+Reach for the other skills only when you're stuck on that particular question.
+
+To schedule `correct`, use a scheduler that runs on your machine and can read your skills. Point the prompt at the file, because a scheduled `/correct` may not start an explicit-only skill:
+
+```text
+Read ~/.claude/skills/correct/SKILL.md and follow it for this repo. Review only.
+```
+
 ## Philosophy
 
 - Give the agent standards, not a script.
