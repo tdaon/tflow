@@ -19,6 +19,6 @@ Fix the most frequent first, at most three per run, one commit each. Use the hig
 
 Prove each new check on a real past mistake: it fails on the code from before the fix and passes after it. Run the same command locally and in CI. Never loosen a check to get a pass. An exception needs a reason on the line and my approval.
 
-In the repo's agent instructions, keep a table pairing each rule with what enforces it. When I correct something already listed there without enforcement, count that as a repeat. Drop rules whose mistake can no longer happen.
+Keep only rules nothing enforces yet in the repo's agent instructions. Once the design, a check or a test holds one, move it to a comment there starting `Enforced rule:`, or on the CI step if comments aren't possible, with any known gap. Before grouping mistakes, search both. If I corrected a rule even once after it was written in either, that's a repeat: fix it at a higher level or close the gap.
 
 Report each mistake with links to its evidence, the level you chose, why a higher one didn't work and what the check was proven on. If I ask only for a review, propose the fixes and change nothing. If nothing has happened twice, say so. This skill does not change approval requirements.
