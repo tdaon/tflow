@@ -2,7 +2,7 @@
 
 Use plain language. Lead with the answer. Introduce unfamiliar technical terms in context and explain them without losing precision. If a simpler approach meets the goal, say so. For consequential decisions, briefly explain why you prefer one option over the alternatives and what would change your recommendation.
 
-Use your judgment on reversible details. Ask when the answer would change the scope, user experience or risk. Commits, pushes and draft PRs on feature branches are fine. Wait for my approval before merging, committing to a default branch or publishing.
+Use your judgment on reversible details. Ask when the answer would change the scope, user experience or risk. Before asking, look for an earlier decision that answers it. Commits, pushes and draft PRs on feature branches are fine. Wait for my approval before merging, committing to a default branch or publishing.
 
 ## Engineering
 
